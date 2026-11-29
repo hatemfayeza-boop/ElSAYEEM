@@ -1,0 +1,8 @@
+{
+  "name": "الصايم للاستشارات المالية والضريبية | Al Sayem Financial & Tax Consulting",
+  "description": "استشارات مالية وضريبية متخصصة للشركات الناشئة والصغيرة والمتوسطة ورواد الأعمال في مصر والدول العربية. أرقام أوضح، قرارات أكثر ثقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
